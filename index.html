@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aiswariya C Nair — Java Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Aiswariya C Nair — Java Full Stack Developer skilled in Angular, Spring Boot, REST APIs, and modern web development." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient glow canvas -->
+  <canvas id="glow-canvas"></canvas>
+
+
+
+
+  
+  <!-- Navigation -->
+  <nav id="main-nav" class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">A.</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+      </div>
+      <a href="#contact" class="nav-cta">Get in Touch <span class="cta-arrow">→</span></a>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+    <div class="mobile-menu-content">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Get in Touch</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <p class="hero-label reveal">SOFTWARE DEVELOPER — JAVA FULL STACK</p>
+      <h1 class="hero-heading reveal reveal-delay-1">
+        <span class="hero-line">Aiswariya</span>
+        <span class="hero-line italic">C Nair</span>
+      </h1>
+      <p class="hero-sub reveal reveal-delay-2">Building responsive &amp; scalable web applications with Angular &amp; Spring Boot.</p>
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="Aiswarya_resume.pdf" download="Aiswarya_Nair_Resume.pdf" class="btn-outline" id="hero-resume-btn">
+          Resume <span class="btn-icon">📄</span>
+        </a>
+        <a href="#projects" class="btn-primary">View Projects <span class="btn-icon">↓</span></a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="scroll-indicator reveal reveal-delay-3">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Scroll down</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <p class="section-label reveal">ABOUT ME</p>
+      <h2 class="section-heading reveal reveal-delay-1">Java Full Stack Developer experienced in building responsive and scalable web applications using <em>Angular</em> and <em>Spring Boot</em>. Skilled in REST API integration, UI development, and data exchange between frontend and backend systems.</h2>
+      <p class="section-text reveal reveal-delay-2">Passionate about developing optimized software solutions following SDLC practices. With a strong foundation in computer science and hands-on experience in both teaching and development, I bring a unique perspective to every project.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <p class="section-label reveal">TECHNICAL SKILLS</p>
+      <h2 class="section-heading-sm reveal reveal-delay-1">Technologies I Work With</h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal reveal-delay-1" id="skill-java">
+          <div class="skill-icon">☕</div>
+          <h3>Core Java</h3>
+          <p>OOP, Collections, Multithreading, Streams</p>
+        </div>
+        <div class="skill-card reveal reveal-delay-2" id="skill-spring">
+          <div class="skill-icon">🍃</div>
+          <h3>Spring Boot</h3>
+          <p>REST APIs, Microservices, JPA, Security</p>
+        </div>
+        <div class="skill-card reveal reveal-delay-1" id="skill-angular">
+          <div class="skill-icon">🅰️</div>
+          <h3>Angular</h3>
+          <p>Components, Services, RxJS, Routing</p>
+        </div>
+        <div class="skill-card reveal reveal-delay-2" id="skill-js">
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>ES6+, DOM, Async, Fetch API</p>
+        </div>
+        <div class="skill-card reveal reveal-delay-1" id="skill-sql">
+          <div class="skill-icon">🗄️</div>
+          <h3>SQL &amp; Databases</h3>
+          <p>MySQL, PostgreSQL, Hibernate ORM</p>
+        </div>
+        <div class="skill-card reveal reveal-delay-2" id="skill-tools">
+          <div class="skill-icon">🛠️</div>
+          <h3>Dev Tools</h3>
+          <p>Git, GitHub, VS Code, Eclipse IDE</p>
+        </div>
+        <div class="skill-card reveal reveal-delay-1" id="skill-html">
+          <div class="skill-icon">🎨</div>
+          <h3>HTML &amp; CSS</h3>
+          <p>Responsive Design, Bootstrap, Flexbox</p>
+        </div>
+        <div class="skill-card reveal reveal-delay-2" id="skill-concepts">
+          <div class="skill-icon">📐</div>
+          <h3>Concepts</h3>
+          <p>REST APIs, SDLC, UI/UX Design</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <p class="section-label reveal">EXPERIENCE</p>
+      <h2 class="section-heading-sm reveal reveal-delay-1">Where I've Contributed</h2>
+
+      <div class="timeline">
+        <div class="timeline-item reveal" id="exp-thinking-code">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Java Developer Intern</h3>
+              <span class="timeline-date">May 2025 – Present</span>
+            </div>
+            <p class="timeline-company">Thinking Code Technologies, Kochi</p>
+            <ul>
+              <li>Developed responsive web interfaces using HTML, CSS, and JavaScript.</li>
+              <li>Integrated backend APIs enabling dynamic data exchange between frontend and server.</li>
+              <li>Collaborated with senior developers on UI component implementation.</li>
+              <li>Optimized frontend performance for improved user experience.</li>
+              <li>Participated in debugging, testing and validating UI functionality.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal reveal-delay-1" id="exp-srisai">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Computer Science Teacher</h3>
+              <span class="timeline-date">Nov 2023 – Apr 2025</span>
+            </div>
+            <p class="timeline-company">Sri Sai Public School, Secunderabad</p>
+            <ul>
+              <li>Delivered lessons on programming languages, algorithms and database systems.</li>
+              <li>Guided students in practical software development and coding exercises.</li>
+              <li>Assisted students in building logic for programming assignments.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <p class="section-label reveal">PROJECTS</p>
+      <h2 class="section-heading-sm reveal reveal-delay-1">Featured Work</h2>
+
+      <div class="projects-grid">
+        <div class="project-card reveal" id="project-thinklife">
+          <div class="project-number">01</div>
+          <h3>THINKLIFE — Insurance Claim Dashboard</h3>
+          <p>Full-stack claims management dashboard using Angular and Spring Boot with PostgreSQL for policy and claims data management. Implemented filtering and data handling for insurance workflow processes.</p>
+          <div class="project-tags">
+            <span>Angular</span>
+            <span>Spring Boot</span>
+            <span>PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-1" id="project-malware">
+          <div class="project-number">02</div>
+          <h3>Malware Detection on Mobile Devices</h3>
+          <p>Android application to detect malware in mobile apps. Implemented deep learning model using Python, TensorFlow and PyTorch with a Java-based interface for mobile device interaction.</p>
+          <div class="project-tags">
+            <span>Android</span>
+            <span>Python</span>
+            <span>TensorFlow</span>
+            <span>Java</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal reveal-delay-2" id="project-medicare">
+          <div class="project-number">03</div>
+          <h3>Online Medicare Donation System</h3>
+          <p>Web-based medicine donation platform with responsive UI using HTML and CSS. Built with PHP and MySQL with full data storage and retrieval functionalities.</p>
+          <div class="project-tags">
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>HTML/CSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="edu-grid">
+        <div class="edu-block">
+          <p class="section-label reveal">EDUCATION</p>
+          <div class="edu-item reveal reveal-delay-1">
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p class="edu-year">2021 – 2023</p>
+            <p class="edu-place">Union Christian College, Aluva</p>
+          </div>
+          <div class="edu-item reveal reveal-delay-2">
+            <h3>B.Sc. Computer Science</h3>
+            <p class="edu-year">2018 – 2021</p>
+            <p class="edu-place">St. Thomas College, Kozhencherry</p>
+          </div>
+        </div>
+        <div class="edu-block">
+          <p class="section-label reveal">CERTIFICATIONS</p>
+          <div class="cert-item reveal reveal-delay-1" id="cert-nptel">
+            <div class="cert-icon">🏅</div>
+            <h3>NPTEL Software Testing</h3>
+          </div>
+          <div class="cert-item reveal reveal-delay-2" id="cert-ibm">
+            <div class="cert-icon">🏅</div>
+            <h3>IBM Applied Data Science Externship</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-container">
+      <p class="section-label reveal">CONTACT</p>
+      <h2 class="contact-heading reveal reveal-delay-1">Ready to build <em>something great</em> together?</h2>
+      <p class="contact-sub reveal reveal-delay-2">Let's connect and discuss your next project.</p>
+      <div class="contact-actions reveal reveal-delay-3">
+        <a href="mailto:aiswariyachilsowrropan@gmail.com" class="btn-primary btn-lg" id="contact-email-btn">
+          Send an Email <span class="btn-icon">→</span>
+        </a>
+        <a href="Aiswarya_resume.pdf" download="Aiswarya_Nair_Resume.pdf" class="btn-outline btn-lg btn-download" id="contact-download-cv">
+          Resume <span class="btn-icon">📄</span>
+        </a>
+      </div>
+      <div class="contact-info reveal reveal-delay-3">
+        <div class="contact-item" id="contact-phone">
+          <span class="contact-icon">📱</span>
+          <span>+91 91885 40611</span>
+        </div>
+        <div class="contact-item" id="contact-email">
+          <span class="contact-icon">✉️</span>
+          <span>aiswariyachilsowrropan@gmail.com</span>
+        </div>
+      </div>
+      <div class="contact-links reveal reveal-delay-3">
+        <a href="#" class="social-link" id="github-link">GitHub</a>
+        <a href="#" class="social-link" id="linkedin-link">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Aiswariya C Nair. All rights reserved.</p>
+      <div class="footer-lang">English · Malayalam · Hindi</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
